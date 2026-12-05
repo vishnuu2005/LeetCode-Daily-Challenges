@@ -1,18 +1,15 @@
 class Solution {
-    // the two neighbours of every letter
-    private static final String[] NEAR = new String[128];
-    static {
-        for (int i = 0; i < 26; i++)
-            NEAR['a' + i] = "" + (char) ('a' + (i + 25) % 26) + (char) ('a' + (i + 1) % 26);
-    }
-
     public String resultingString(String s) {
-        StringBuilder stack = new StringBuilder(" ");
-        for (char ch : s.toCharArray())
-            if (NEAR[ch].indexOf(stack.charAt(stack.length() - 1)) >= 0)
-                stack.setLength(stack.length() - 1);
-            else
-                stack.append(ch);
-        return stack.substring(1);
+       char[]st=new char[s.length()];
+       int top=-1;
+       for(char a:s.toCharArray()){
+        if(top>=0 && (Math.abs(a-st[top])==1 || Math.abs(a-st[top])==25)){
+            top--;
+        }
+        else{
+            st[++top]=a;
+        }
+       }
+       return new  String(st,0,top+1);
     }
 }
