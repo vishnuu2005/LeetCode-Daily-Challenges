@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/vishnuu2005/LeetCode-Daily-Challenges/tree/master/2256-minimum-average-difference) |
 ## Number Theory
 |  |
 | ------- |
