@@ -1,12 +1,22 @@
+import java.util.HashSet;
+
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        Map<String, Long> count = Arrays.stream(arr)
-            .collect(Collectors.groupingBy(s -> s, Collectors.counting()));
-
-        return Arrays.stream(arr)
-            .filter(s -> count.get(s) == 1)
-            .skip(k - 1)
-            .findFirst()
-            .orElse("");
+        HashSet<String> seen = new HashSet<>();
+        HashSet<String> repeated = new HashSet<>();
+        for (String word : arr) {
+            if (!seen.add(word)) {
+                repeated.add(word);
+            }
+        }
+        for (String word : arr) {
+            if (!repeated.contains(word)) {
+                k--;
+                if (k == 0) {
+                    return word;
+                }
+            }
+        }
+        return "";
     }
 }
